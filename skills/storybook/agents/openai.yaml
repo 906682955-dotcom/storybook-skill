@@ -1,4 +1,4 @@
 interface:
   display_name: "Storybook · 互动立体书"
-  short_description: "用纸艺、动作卡、镜头和声音，把真实回忆做成可翻阅的立体绘本"
-  default_prompt: "请用 $storybook 把我提供的记忆做成一本互动立体书，先完成一页可以翻开、进入和退回的故事。"
+  short_description: "从一句回忆开始，分步准备故事、人物和素材，做一本能翻开、走进去的纸书"
+  default_prompt: "请用 $storybook 带我做一本互动立体书。先问我送给谁、想留住哪一刻，做到需要素材时再告诉我该提供什么。"
